@@ -7,6 +7,9 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v15.2.0 - 2026-12-01
+
+- Build against vscp v26.12.1.3 (was d75d4f5c6)
 - Build against the latest vscp master (d75d4f5c6)
 - Man page vscpl2drv-tcpipsrv(1) describes the driver and its configuration file. It is converted from man/vscpl2drv-tcpipsrv.1.md with pandoc when the driver is built and installed in share/man/man1; old man page scripts and generated files are removed
 - Binary mode uses the stream prefix from the specification, `[0x55][version:3 | length:13]`, instead of a two byte length. Clients using the old framing must be updated

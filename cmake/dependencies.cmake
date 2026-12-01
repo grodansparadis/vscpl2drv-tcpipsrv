@@ -39,8 +39,8 @@ include(FetchContent)
 
 # vscp 1ab1314 (development)
 FetchContent_Declare(vscp
-  URL https://codeload.github.com/grodansparadis/vscp/tar.gz/d75d4f5c6c097a1dca841b63727c79c522b701ce
-  URL_HASH SHA256=709763c16c995b65787e72947f9c3f45a03a404c708286c7cad00b53dcaedbb5
+  URL https://codeload.github.com/grodansparadis/vscp/tar.gz/1071f20f5335bfacc96708e138304da9a2678e33
+  URL_HASH SHA256=48072258dc476030667bab6559d43c1162b1e2a861eb455144f475b862089d5e
   SOURCE_SUBDIR _no_cmake_)
 
 # mongoose 7.22 (9ccfc02)
