@@ -73,9 +73,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # Linux on the oldest supported Ubuntu, so the .deb also runs on
+        # Debian 12 and Ubuntu 22.04/24.04 (ubuntu-latest needs a newer glibc)
+        os: [ubuntu-22.04, windows-latest, macos-latest]
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-22.04
             triplet: x64-linux
             generator: "Unix Makefiles"
             package_manager: "apt"

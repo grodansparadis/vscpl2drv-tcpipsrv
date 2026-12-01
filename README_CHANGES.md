@@ -69,6 +69,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 - Update (74fac9d)
 - Update (5c1ef4b)
 - ...and 12 earlier commits (see `git log`)
+- The Linux packages are built on Ubuntu 22.04, so they install and load on Debian 12 and Ubuntu 22.04/24.04, and the .deb depends on the runtime libraries the driver needs (it depended on libexpat-dev and libssl-dev)
 
 ## v15.0.0 - 2021-06-30
 
