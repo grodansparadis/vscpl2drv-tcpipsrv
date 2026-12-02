@@ -43,3 +43,6 @@ config.h.in~
 
 # Old submodule checkouts (dependencies are fetched by CMake now)
 third-party/
+
+# Codacy tooling
+.codacy/
