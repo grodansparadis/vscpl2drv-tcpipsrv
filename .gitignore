@@ -46,3 +46,6 @@ third-party/
 
 # Codacy tooling
 .codacy/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscpl2drv-tcpipsrv.pdf

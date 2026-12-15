@@ -888,3 +888,10 @@ The driver includes third-party code under its own licenses:
 At run time the driver links OpenSSL, expat and libcurl from the system.
 
 The documentation in the `docs` folder is licensed under [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl2drv-tcpipsrv.pdf](https://github.com/grodansparadis/vscpl2drv-tcpipsrv/releases/download/docs-latest/vscpl2drv-tcpipsrv.pdf) (latest, made from the docs on main).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
