@@ -3,7 +3,6 @@
 * [Build the driver from source](./build.md)
 * [Configure the driver](./configure.md)
 * [Test and use the driver](./using.md)
-* [Security considerations](./security.md)
 * [FAQ](./faq.md)
 * [Useful links](./links.md)
 * [Self signed server certificates](./self_signed_server_certificates.md)

@@ -105,6 +105,42 @@ The user database is separated from the configuration file for security reasons 
 
 The format for the user file is specified [below](#user-file-format).
 
+### User file format :id=user-file-format
+
+The user file is a JSON file with one array, `users`, that has one object for each user:
+
+```json
+{
+  "users" : [
+    {
+      "name" : "admin",
+      "password" : "2d1e4f91dae49cd08eaba2293e422273",
+      "full-name" : "Super User",
+      "rights" : "admin",
+      "remotes" : [ "+127.0.0.0/24", "+192.168.0.0/16" ],
+      "allow-events" : "",
+      "filter" : "",
+      "mask" : "",
+      "note" : "username='admin' password='secret'"
+    }
+  ]
+}
+```
+
+| Field | Description |
+| ----- | ----------- |
+| name | The user name. Required. |
+| password | The MD5 hash of `name:password` as 32 hex digits. For user `admin` with the password `secret` it is the MD5 of `admin:secret`, made for example with `echo -n "admin:secret" \| md5sum`. Required. |
+| full-name | The user's full name (optional). |
+| rights | One right, or an array of them (default `user`). `admin` gives all rights and `user` the rights of a normal user. Single rights can be added: `tcpip`, `send-events`, `receive-events`, `l1ctrl-events`, `l2ctrl-events`, `hlo-events`, `set-filter`, `set-guid`, `shutdown`, `restart`, `interface` and `test`. |
+| remotes | The hosts the user may connect from: a string or an array. Each entry is `+` (allow) or `-` (deny) followed by an IPv4 address or network, e.g. `+192.168.1.0/24`. Empty or left out: any host may connect. |
+| allow-events | The events the user may send: a string or an array of `class:type` entries, with class and type as four hex digits; `*` matches any type or class, e.g. `000A:*` or `001E:0009`. Empty or left out: all events (that the rights allow). |
+| filter | Receive filter for the user, as `priority,class,type,GUID` (optional). |
+| mask | Receive mask for the user, in the same form as the filter (optional). |
+| note | A note (optional). |
+
+Users with no name or no password are skipped (a warning is logged).
+
 ## max-client-queue-size
 Maximum number of events in the client send queue. If the queue is full new events for the client are dropped.
 
