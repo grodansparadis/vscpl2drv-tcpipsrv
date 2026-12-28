@@ -6,6 +6,8 @@
 
 ![](https://github.com/grodansparadis/vscp-logo/blob/master/logo-128x128.png)
 
+**Documentation:** [docs](docs/README.md)
+
 
   * **Available for**: Linux, Windows, Macintosh
   * **Driver Linux**: libvscpl2drv-tcpipsrv.so
